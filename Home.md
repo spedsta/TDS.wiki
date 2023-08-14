@@ -15,8 +15,10 @@ Nonce: the universally unique identifier (UUID) generated for each API request. 
 
 HTTP Method: Capital letters for the HTTP method.  Example: ```“GET”, “POST”, “DELETE”``` etc.
 
-The body of the request hashed by SHA256:  
-The sending URL : Example: “'/v1.0/telegram1A”
+The body of the request hashed by SHA256: Example body would be: 
+```{ "Type": "trips", "Version": "v1", "Body":"blah"}```
+ 
+The sending URL : Example: ```“/api/tds"```
 
 The HMAC signature can be in the header as “sign”: “HMAC signature” OR in the URL as “mac=HMAC signature”.
 
