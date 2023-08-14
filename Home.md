@@ -1,9 +1,9 @@
-When you make requests to TDS APIs, provide a signature to verify your identity and ensure data security. This topic describes how to generate a signature in a request.
 
-# A SSL/TLS
+
+# SSL/TLS
 Requests shall be sent to endpoints in secure ```HTTP``` format. ```HTTP``` formats are not accepted. Example ```https://tdsvendor.com/tds```.
 
-# A HMAC SIGNATURE CREATION
+# HMAC SIGNATURE CREATION
 
 HMAC-SHA256 is used in API services to create a message digest.
 
