@@ -13,7 +13,7 @@ Timestamp: 13-digit standard timestamp in string format (the number of milliseco
 
 Nonce: the universally unique identifier (UUID) generated for each API request. Combined with the timestamp, the UUID ensures the uniqueness of API requests. Example: ```“649341d1-0250-480c-b221-8f6a456ac7e8”```
 
-HTTP Method: Capital letters for the HTTP method.  Example: ```“GET”, “POST”, “DELETE”``` etc.
+HTTP Method: Capital letters for the HTTP method.  Example: ```“GET”``` etc.
 
 The body of the request hashed by SHA256: Example body would be: 
 ```{ "Type": "trips", "Version": "v1", "Body":"blah"}```
