@@ -11,7 +11,7 @@ Example string input that will be part of the HMAC hash (this is in exact order)
 
 **client_id**: this is the GUID that represents the client or organization ID. This is public and unique to each organization. Example: ```“649341d1-0250-480c-b221-8f6a456ac7e8”```
 
-**timestamp**: 13-digit standard timestamp in string format (the number of milliseconds elapsed since the epoch). Example: ```“1691351564000”```
+**timestamp**: 13-digit standard timestamp of the current time in string format (the number of milliseconds elapsed since the epoch). Example: ```“1691351564000”```
 
 **nonce**: the universally unique identifier (UUID) generated for each API request. Combined with the timestamp, the UUID ensures the uniqueness of API requests. Example: ```“588841d1-0250-480c-b221-8f6a456ac7e8”```
 
