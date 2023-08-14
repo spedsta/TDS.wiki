@@ -26,9 +26,10 @@ Given the above examples, the INPUT_STRING which is input to the SHA256 hash fun
 INPUT_STRING = 
 ```649341d1-0250-480c-b221-8f6a456ac7e8+1691351564000+649341d1-0250-480c-b221-8f6a456ac7e8+GET+{ "Type": "trips", "Version": "v1", "Body":"blah"}+/api/tds```
 
+**NOTE**: The JSON body in the above example would be SHA256 message digest of the body
+
 The output SIGNATURE_STRING in the above example could be ```e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855```.
 
-**NOTE: The JSON body in the above example would be SHA256 message digest of the body
 
 The HMAC parameters of ```client_id```,```timestamp``` and ```nonce``` are sent in the "Authorization" header and separated by colons:
 ```AUTHORIZATION: SIGNATURE_STRING:client_id:timestamp:nonce```
