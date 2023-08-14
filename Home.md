@@ -28,7 +28,7 @@ INPUT_STRING =
 
 The output SIGNATURE_STRING in the above example could be ```e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855```.
 
-**NOTE THE JSON BODY in the above example would be SHA256 message digest of the body
+**NOTE: The JSON body in the above example would be SHA256 message digest of the body
 
 The HMAC parameters of ```client_id```,```timestamp``` and ```nonce``` are sent in the "Authorization" header and separated by colons:
 ```AUTHORIZATION: SIGNATURE_STRING:client_id:timestamp:nonce```
