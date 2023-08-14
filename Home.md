@@ -1,3 +1,10 @@
+When you make requests to TDS APIs, provide a signature to verify your identity and ensure data security. This topic describes how to generate a signature in a request.
+
+#A SSL/TLS
+Web hooks shall be sent to endpoints in secure ```HTTP``` format. ```HTTP``` formats are not accepted. Example ```https://tdsvendor.com/tds```.
+
+#A HMAC SIGNATURE CREATION
+
 Example string input that will be part of the HMAC hash (this is in exact order):
 
 AccessKey: this is the GUID that represents the client or organization ID. This is public and unique to each organization. Example: ```“649341d1-0250-480c-b221-8f6a456ac7e8”```
