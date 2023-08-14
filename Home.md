@@ -22,7 +22,7 @@ Example string input that will be part of the HMAC hash (this is in exact order)
  
 **The sending URL** : Example: ```“/api/tds"```
 
-Given the above examples, the INPUT_STRING which is input to the hash would be (+ sign below indicates concatenation of the string and not a + sign in the string):
+Given the above examples, the INPUT_STRING which is input to the SHA256 hash function would be (+ sign below indicates concatenation of the string and not a + sign in the string):
 INPUT_STRING = 
 ```649341d1-0250-480c-b221-8f6a456ac7e8+1691351564000+649341d1-0250-480c-b221-8f6a456ac7e8+GET+{ "Type": "trips", "Version": "v1", "Body":"blah"}+/api/tds```
 
