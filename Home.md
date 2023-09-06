@@ -11,9 +11,9 @@ The private key that will be used as input into the SHA256 function which will b
 
 Example string input that will be part of the HMAC hash (this is in exact order):
 
-**sender_id**: this is the GUID that represents the client or organization ID sending the request. This is public and unique to each organization. Example: ```“649341d1-0250-480c-b221-8f6a456ac7e8”```
+**sender_id**: this is the GUID that represents the client or organization ID sending the request. This is public and unique to each organization. Example: ```“649341d1-0250-480c-b221-8f6a456ac7e8”``` OR ```"USA.CO.80513.RAFT"```
 
-**receiver_id**: this is the GUID that represents the client or organization ID that is receiving the request. This is public and unique to each organization. Example: ```“38330416-beb1-4fc0-9943-f0d3d06ebb08”```
+**receiver_id**: this is the GUID that represents the client or organization ID that is receiving the request. This is public and unique to each organization. Example: ```“38330416-beb1-4fc0-9943-f0d3d06ebb08”``` OR ```"USA.CO.80513.SAINT"```
 
 **timestamp**: 13-digit standard timestamp of the current time in string format (the number of milliseconds elapsed since the epoch). Example: ```“1691351564000”```
 
